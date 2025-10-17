@@ -1,0 +1,8 @@
+#!/bin/bash
+
+# Configuration for MQTT Broker
+mqtt_broker="ip_or_name"
+mqtt_port="1883"
+mqtt_username="username"
+mqtt_password="password"
+mqtt_client_id="upsc_device_name"

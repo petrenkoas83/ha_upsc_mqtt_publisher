@@ -1,0 +1,16 @@
+[Unit]
+Description=UPS MQTT Publisher for Home Assistant
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/bin/bash -c '/root/ups-json-publisher/mqtt_upsc_script.sh bvse800'
+Restart=always
+RestartSec=30
+User=root
+WorkingDirectory=/root/ups-json-publisher
+Environment=PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+
+[Install]
+WantedBy=multi-user.target
+
